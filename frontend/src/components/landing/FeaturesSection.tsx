@@ -207,21 +207,21 @@ function VisualBuilderAnimation() {
       <motion.div className="absolute" style={{ left: 20, top: 12 }}
         animate={{ scale: activeNode === 0 ? 1.1 : 1 }} transition={{ duration: 0.3 }}>
         <div className={`w-8 h-8 bg-white rounded-lg shadow border ${activeNode === 0 ? 'border-orange-400 ring-2 ring-orange-100' : 'border-gray-200'} flex items-center justify-center`}>
-          <img src="/icons/connectors/gmail.png" alt="" className="w-5 h-5" />
+          <img src="/icons/connectors/gmail.png" alt="" aria-hidden="true" className="w-5 h-5" />
         </div>
       </motion.div>
 
       <motion.div className="absolute" style={{ left: 88, top: 12 }}
         animate={{ scale: activeNode === 1 ? 1.1 : 1 }} transition={{ duration: 0.3 }}>
         <div className={`w-8 h-8 bg-white rounded-lg shadow border ${activeNode === 1 ? 'border-orange-400 ring-2 ring-orange-100' : 'border-gray-200'} flex items-center justify-center`}>
-          <img src="/icons/connectors/github.png" alt="" className="w-5 h-5" />
+          <img src="/icons/connectors/github.png" alt="" aria-hidden="true" className="w-5 h-5" />
         </div>
       </motion.div>
 
       <motion.div className="absolute" style={{ left: 156, top: 12 }}
         animate={{ scale: activeNode === 2 ? 1.1 : 1 }} transition={{ duration: 0.3 }}>
         <div className={`w-8 h-8 bg-white rounded-lg shadow border ${activeNode === 2 ? 'border-orange-400 ring-2 ring-orange-100' : 'border-gray-200'} flex items-center justify-center`}>
-          <img src="/icons/connectors/notion.png" alt="" className="w-5 h-5" />
+          <img src="/icons/connectors/notion.png" alt="" aria-hidden="true" className="w-5 h-5" />
         </div>
       </motion.div>
     </div>
